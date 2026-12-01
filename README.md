@@ -1,104 +1,67 @@
 <div align="center">
 
-# Hi, I'm Renad Eid
+# Hi, I'm Renad Eid 👋
 
-### Junior Product Designer · Arabic-first experiences · Thoughtful interactions
+**Product Designer · Enterprise SaaS & Cloud · Arabic-first UX**
 
-I turn complex workflows into clear, accessible digital experiences—from healthcare portals and operational dashboards to cloud product interfaces.
+I turn complex workflows into clear, usable interfaces, and I can build them too.
 
-[Explore my projects](https://github.com/renadeid?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-renad--eid--design-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/renad-eid-design/)
+[![Location](https://img.shields.io/badge/Based_in-Cairo,_Egypt-1E293B?style=flat)](#)
 
 </div>
 
 ---
 
-## About me
+### About me
 
-I'm a **Junior Product Designer** working across product thinking, user flows, wireframing, prototyping, interaction design, and UI systems.
+Product designer at **Roaya IT Solutions**, working on enterprise SaaS and cloud products. My background is Computer Science and front-end development, so I design with implementation in mind and work closely with engineers.
 
-My work connects **design craft with technical implementation**. I care about clear information architecture, responsive layouts, purposeful motion, and Arabic/English experiences that feel natural in both RTL and LTR.
+I care about clear information architecture, data-rich dashboards, and **Arabic / English experiences that feel natural in both RTL and LTR**.
 
-## Featured projects
+---
 
-### [Company Hub — Internal Workspace](https://github.com/renadeid/Internal-App)
+### ✦ Featured projects
 
-A company workspace connecting projects, tasks, marketing campaigns, deliverables, and shared assets.
+| Project | What it is | Built with | Links |
+| :--- | :--- | :--- | :--- |
+| **PerfectScan**<br>Radiology Center Portal | Arabic-first patient portal (booking, exam prep, reports) and an admin dashboard for bookings and report approval | Supabase Auth · PostgreSQL RLS · JS | [Live](https://renadeid.github.io/PerfectScan/) · [Code](https://github.com/renadeid/PerfectScan) |
+| **Company Hub**<br>Internal Workspace | One workspace for projects, tasks, marketing campaigns, deliverables and shared assets, with role-based permissions | Next.js · TypeScript · Tailwind · shadcn/ui · Supabase | [Live](https://roaya-connect.vercel.app) · [Code](https://github.com/renadeid/Internal-App) |
+| **Roaya IT**<br>Bilingual Website | English / Arabic corporate site with RTL switching, light / dark themes and reusable components | Angular · TypeScript · Tailwind · ngx-translate | [Code](https://github.com/renadeid/roaya) |
+| **PerfectScan Payroll**<br>Operations Dashboard | Arabic RTL dashboard for staff and doctor pay (fixed, per-shift or % of cases) and daily expenses | Next.js · TypeScript · PostgreSQL | [Code](https://github.com/renadeid/PerfectScanApp) |
+| **CloudEdge**<br>Interactive Product Page | Responsive page that explains a technical cloud product through clear hierarchy and interaction | React · TypeScript · Vite | [Live](https://cloud-edge-interactive-page.vercel.app) · [Code](https://github.com/renadeid/CloudEdge-interactive-page) |
+| **AWS Partnership**<br>Business Storytelling | Single-page presentation of a cloud partnership story for business audiences | HTML · CSS · JS | [Live](https://renadeid.github.io/AWS-Partnership/) · [Code](https://github.com/renadeid/AWS-Partnership) |
 
-- Brings dashboard summaries, project details, team activity, and an asset library into a consistent navigation system.
-- Explores connected workflows for campaign planning, task ownership, and deliverable review.
-- **Built with:** Next.js, React, TypeScript, Tailwind CSS, and shadcn/ui, with Supabase integration.
+**Also contributed to:** [Daily Update](https://github.com/renadeid/daily-update-windows) (Windows desktop updater, Electron) · [WorldPosta Identity](https://github.com/renadeid/Worldposta-Identity) (enterprise platform storytelling)
 
-### [Roaya IT — Bilingual Corporate Website](https://github.com/renadeid/roaya)
+---
 
-An English/Arabic IT services website with responsive layouts, RTL language switching, and light/dark themes.
+### ✦ How I work
 
-- Organizes services, industries, pricing, and company information into a cohesive browsing experience.
-- Uses reusable components, shared theme foundations, and lazy-loaded routes.
-- **Built with:** Angular, TypeScript, Tailwind CSS, SCSS, and ngx-translate.
+1. **Understand the workflow:** map journeys, tasks and information before shaping screens.
+2. **Design for clarity:** make complex data easy to scan, understand and act on.
+3. **Build reusable systems:** consistent components and responsive foundations.
+4. **Design for both directions:** Arabic / English layouts, readability and accessibility.
+5. **Carry it through delivery:** use front-end knowledge to ship what was designed.
 
-### [PerfectScan — Radiology Center Portal](https://github.com/renadeid/PerfectScan)
+---
 
-An Arabic-first patient and administration experience for a radiology center, bringing booking, examination preparation, appointments, and medical reports into one workflow.
+### ✦ Tools
 
-- **Patient experience:** examination selection, branch and time selection, preparation instructions, and report access.
-- **Administration:** appointment management, patient records, report approval, and branch operations.
-- **Implementation:** Supabase Auth, PostgreSQL, row-level security, and private file storage.
+**Design:** Figma · User flows · Wireframes · Prototyping · Design systems
 
-### [PerfectScan Payroll — Staff Pay & Daily Expenses](https://github.com/renadeid/PerfectScanApp)
+**Front-end:** HTML · CSS · JavaScript · TypeScript · React · Next.js · Angular · Tailwind CSS
 
-An Arabic RTL operations dashboard for managing staff, reporting doctors, monthly payroll, and daily expenses.
+**Backend & data:** Supabase · PostgreSQL · Git
 
-- Supports fixed salaries, per-shift doctor pay, and percentage-based compensation.
-- Organizes employee records, payroll calculations, and expense tracking in a focused interface.
-- **Built with:** Next.js App Router, React, TypeScript, and PostgreSQL.
-
-### [Daily Update — Windows Desktop App](https://github.com/renadeid/daily-update-windows)
-
-A desktop utility that brings Git repository updates and Windows package management into a single interface.
-
-- Discovers repositories, installed applications, development tools, and runtimes.
-- Lets users check available updates, select individual items, and confirm before updating.
-- **Built with:** Electron, JavaScript, HTML/CSS, Git, and winget.
-
-### [WorldPosta Identity — Enterprise Platform Storytelling](https://github.com/renadeid/Worldposta-Identity)
-
-An interactive overview for telecom and ISP decision-makers evaluating a branded cloud, collaboration, security, and billing ecosystem.
-
-- Structures a complex platform narrative around ownership, capabilities, and technical evaluation.
-- Connects information hierarchy, visual identity, and purposeful motion in a presentation-style web experience.
-- **Built with:** HTML, CSS, and JavaScript.
-
-## More interface explorations
-
-| Project | Focus |
-| :--- | :--- |
-| [CloudEdge Interactive Page](https://github.com/renadeid/CloudEdge-interactive-page) | Responsive cloud product presentation, visual hierarchy, and interaction design. |
-| [AWS Partnership](https://github.com/renadeid/AWS-Partnership) | Cloud partnership storytelling and business-focused presentation. |
-
-## How I approach product design
-
-| Focus | What it means in my work |
-| :--- | :--- |
-| **Understand the workflow** | Map journeys, tasks, and information before shaping screens. |
-| **Design for clarity** | Make complex information easier to scan, understand, and act on. |
-| **Build reusable systems** | Create consistent components and responsive UI foundations. |
-| **Consider language and access** | Account for Arabic/English layouts, readability, and accessibility. |
-| **Carry design through delivery** | Use frontend knowledge to collaborate with engineers and refine implementation. |
-
-## Tools & technical fluency
-
-**Design:** Figma · User flows · Wireframes · Prototypes · Interaction design · UI systems
-
-**Frontend:** HTML · CSS · JavaScript · TypeScript · React · Next.js · Angular · Tailwind CSS · SCSS · Vite
-
-**Product implementation:** Supabase · PostgreSQL · Electron · Git · GitHub
-
-## Explore & connect
-
-Browse the featured repositories for implementation details and setup instructions, or explore [all public projects](https://github.com/renadeid?tab=repositories).
+**AI-assisted workflow:** Claude · Cursor · Codex
 
 ---
 
 <div align="center">
-  <strong>Designing useful products with clarity, care, and attention to detail.</strong>
+
+**Open to Product Design / UI-UX opportunities and collaborations.**
+
+Let's connect on [LinkedIn](https://www.linkedin.com/in/renad-eid-design/).
+
 </div>
