@@ -7,7 +7,7 @@
 I turn complex workflows into clear, usable interfaces, and I can build them too.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-renad--eid--design-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/renad-eid-design/)
-[![Location](https://img.shields.io/badge/Based_in-Cairo,_Egypt-1E293B?style=flat)](#)
+![Based in Cairo, Egypt](https://img.shields.io/badge/Based_in-Cairo,_Egypt-1E293B?style=flat)
 
 </div>
 
@@ -18,6 +18,15 @@ I turn complex workflows into clear, usable interfaces, and I can build them too
 Product designer at **Roaya IT Solutions**, working on enterprise SaaS and cloud products. My background is Computer Science and front-end development, so I design with implementation in mind and work closely with engineers.
 
 I care about clear information architecture, data-rich dashboards, and **Arabic / English experiences that feel natural in both RTL and LTR**.
+
+---
+
+### ✦ Selected work
+
+| | |
+| :---: | :---: |
+| [<img src="assets/cloudedge.png" alt="CloudEdge product page" width="100%">](https://cloud-edge-interactive-page.vercel.app)<br>**CloudEdge** · Interactive product page | [<img src="assets/perfectscan.png" alt="PerfectScan patient portal in Arabic" width="100%">](https://renadeid.github.io/PerfectScan/)<br>**PerfectScan** · Arabic patient portal |
+| [<img src="assets/aws.png" alt="AWS Partnership page" width="100%">](https://renadeid.github.io/AWS-Partnership/)<br>**AWS Partnership** · Business storytelling | [<img src="assets/payroll.png" alt="Payroll dashboard in Arabic with sample data" width="100%">](https://github.com/renadeid/PerfectScanApp)<br>**PerfectScan Payroll** · RTL dashboard (sample data) |
 
 ---
 
